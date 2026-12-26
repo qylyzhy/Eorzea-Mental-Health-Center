@@ -1,0 +1,29 @@
+[
+  {
+    "Author": "qylyzhy",
+    "Name": "死有余辜",
+    "InternalName": "DeathLines",
+    "AssemblyVersion": "1.0.1.0",
+    "Changelog": "优先从战斗日志识别击杀者，兼容怪物编号和带图标的名字。输入 /syyg last 查看上一次死亡的判定。",
+    "Punchline": "死亡消息随机抽。碰到水元精，就加入水循环。",
+    "Description": "将自己的死亡消息替换为随机文案，支持怪物专属文案和本地预览。输入 /syyg 打开设置，输入 /syyg test 水元精 试读。不向任何聊天频道发送消息。",
+    "Tags": [
+      "死亡",
+      "聊天",
+      "娱乐"
+    ],
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "RepoUrl": "https://github.com/qylyzhy/Eorzea-Mental-Health-Center",
+    "AcceptsFeedback": false,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/qylyzhy/Eorzea-Mental-Health-Center/main/DeathLines-1.0.1.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/qylyzhy/Eorzea-Mental-Health-Center/main/DeathLines-1.0.1.0.zip",
+    "DownloadCount": 0,
+    "LastUpdate": 1798325626
+  }
+]
