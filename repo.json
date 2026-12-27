@@ -3,8 +3,8 @@
     "Author": "qylyzhy",
     "Name": "死有余辜",
     "InternalName": "DeathLines",
-    "AssemblyVersion": "1.1.1.0",
-    "Changelog": "全部内置文案以死者开头，紧接着显示击杀者。27 条 PvE、32 条 PvP 和水元精专属文案均已更新。自动升级旧版默认文件，保留个人自定义文件。",
+    "AssemblyVersion": "1.1.2.0",
+    "Changelog": "玩家名显示为「角色名@原始服务器」。跨服时仍显示所属世界，PvP 双方分别显示各自的服务器。怪物、分身和场地伤害保留原名。",
     "Punchline": "你的防御已经按了，对手和服务器都说没按。",
     "Description": "在本地替换死亡提示，先显示死者，再显示击杀者。支持通用、怪物专属和 PvP 文案。输入 /syyg 打开设置，/syyg test 魔界花 或 /syyg test pvp 预览。不会向聊天频道发言。",
     "Tags": [
@@ -22,9 +22,9 @@
     "LoadRequiredState": 0,
     "LoadSync": false,
     "CanUnloadAsync": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/qylyzhy/Eorzea-Mental-Health-Center/main/DeathLines-1.1.1.0.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/qylyzhy/Eorzea-Mental-Health-Center/main/DeathLines-1.1.1.0.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/qylyzhy/Eorzea-Mental-Health-Center/main/DeathLines-1.1.2.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/qylyzhy/Eorzea-Mental-Health-Center/main/DeathLines-1.1.2.0.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1798383888
+    "LastUpdate": 1798386143
   }
 ]
