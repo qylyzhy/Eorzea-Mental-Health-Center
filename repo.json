@@ -3,9 +3,9 @@
     "Author": "qylyzhy",
     "Name": "死有余辜",
     "InternalName": "DeathLines",
-    "AssemblyVersion": "1.1.3.0",
-    "Changelog": "角色名和原始服务器之间改用游戏原生跨服图标。PvE、PvP、预览和最近一次判定均已适配。保留个人文案中的普通 @。",
-    "Punchline": "你的防御已经按了，对手和服务器都说没按。",
+    "AssemblyVersion": "1.1.4.0",
+    "Changelog": "更新默认文案，现有 26 条 PvE 和 31 条 PvP 文案。保留个人自定义文件。设置窗口移除最近一次击倒记录，避免显示其他玩家的姓名和服务器。",
+    "Punchline": "自定义你的死亡信息，pvp与pve互相独立，并且支持自定义被指定怪物打倒的死亡信息",
     "Description": "在本地替换死亡提示，先显示死者，再显示击杀者。支持通用、怪物专属和 PvP 文案。输入 /syyg 打开设置，/syyg test 魔界花 或 /syyg test pvp 预览。不会向聊天频道发言。",
     "Tags": [
       "死亡",
@@ -22,9 +22,9 @@
     "LoadRequiredState": 0,
     "LoadSync": false,
     "CanUnloadAsync": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/qylyzhy/Eorzea-Mental-Health-Center/main/DeathLines-1.1.3.0.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/qylyzhy/Eorzea-Mental-Health-Center/main/DeathLines-1.1.3.0.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/qylyzhy/Eorzea-Mental-Health-Center/main/DeathLines-1.1.4.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/qylyzhy/Eorzea-Mental-Health-Center/main/DeathLines-1.1.4.0.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1798387622
+    "LastUpdate": 1798390276
   }
 ]
